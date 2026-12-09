@@ -1,0 +1,35 @@
+{
+ "cleanUrls": true,
+ "redirects": [
+  {
+   "source": "/aboutus",
+   "destination": "/about",
+   "permanent": false
+  },
+  {
+   "source": "/subscribe",
+   "destination": "/contact",
+   "permanent": false
+  },
+  {
+   "source": "/support",
+   "destination": "/contact",
+   "permanent": false
+  },
+  {
+   "source": "/contactus",
+   "destination": "/contact",
+   "permanent": false
+  },
+  {
+   "source": "/events",
+   "destination": "/contact",
+   "permanent": false
+  },
+  {
+   "source": "/resources",
+   "destination": "/",
+   "permanent": false
+  }
+ ]
+}
