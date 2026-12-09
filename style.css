@@ -179,3 +179,6 @@ nav .m a{position:relative}nav .m a[aria-current]::after{content:"";position:abs
 @media(max-width:720px){.srch{margin:20px 0 12px}.srch input{max-width:none;width:100%}}
 @media(max-width:720px){.srch.tools{overflow:visible;margin-inline:0;padding:0}}
 @media(max-width:720px){.tools.chips{margin:0 calc(-1*max(4vw,18px)) 14px}}
+.spon p{text-wrap:pretty}
+@media(min-width:821px) and (max-width:1180px){.spon p{font-size:clamp(14px,1.55vw,18px)}}@media(max-width:380px){.spon p{font-size:16px}}
+@media(min-width:821px) and (max-width:860px){.spon p{font-size:13.5px}}
