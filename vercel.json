@@ -30,6 +30,36 @@
    "source": "/resources",
    "destination": "/",
    "permanent": false
+  },
+  {
+   "source": "/shop",
+   "destination": "https://futureancestors.printful.me/",
+   "permanent": false
+  },
+  {
+   "source": "/merch",
+   "destination": "https://futureancestors.printful.me/",
+   "permanent": false
+  },
+  {
+   "source": "/tee",
+   "destination": "https://futureancestors.printful.me/",
+   "permanent": false
+  },
+  {
+   "source": "/tote",
+   "destination": "https://futureancestors.printful.me/product/future-ancestors-tote-leave-a-blueprint",
+   "permanent": false
+  },
+  {
+   "source": "/sticker",
+   "destination": "https://futureancestors.printful.me/",
+   "permanent": false
+  },
+  {
+   "source": "/pins",
+   "destination": "https://futureancestors.printful.me/",
+   "permanent": false
   }
  ]
 }
