@@ -182,3 +182,15 @@ nav .m a{position:relative}nav .m a[aria-current]::after{content:"";position:abs
 .spon p{text-wrap:pretty}
 @media(min-width:821px) and (max-width:1180px){.spon p{font-size:clamp(14px,1.55vw,18px)}}@media(max-width:380px){.spon p{font-size:16px}}
 @media(min-width:821px) and (max-width:860px){.spon p{font-size:13.5px}}
+.evt{border-top:1px solid var(--rule)}
+.shop{padding-top:clamp(28px,4vw,48px)}.shop p{font-size:clamp(19px,1.8vw,24px);margin-bottom:22px}
+.top+.shop{border-top:0}
+.top:has(+.shop){border-bottom:0;padding-bottom:0}.shop{padding-top:clamp(20px,2.4vw,32px)}
+/* footer v4: distinct */
+.ft{background:#141414;border-top:6px solid var(--y);padding-top:clamp(36px,4.5vw,60px)}
+.fg{align-items:center}
+.fn{background:var(--y);color:#000;border-radius:22px;padding:clamp(24px,3vw,40px)}
+.fn h2{color:#000}.fn p{color:#2b2b2b}
+.fn .btn{background:#000;color:#fff;box-shadow:0 0 0 5px var(--y),0 0 0 6px #000}.fn .btn:hover{background:#fff;color:#000}.fn :focus-visible{outline-color:#000}
+.fs a{border-color:#4a4a4a}
+.fb{border-top-color:#2e2e2e}
